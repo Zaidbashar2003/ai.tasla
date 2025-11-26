@@ -1,0 +1,4 @@
+TESLA STOCK ANALYSIS SUMMARY (2010-2015)
+==================================================
+Total Trading Days: 2956
+Total Return: 21120.59%
